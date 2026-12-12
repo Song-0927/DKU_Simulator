@@ -8,14 +8,14 @@ Can you fit a demanding course schedule, a research project, and time with frien
 
 With Python and Tkinter installed, open a terminal in the folder containing `Main.py` and run `python3 Main.py`. The home screen offers three ways to explore the project.
 
-Start Simulator |  
-What you can expect: Pick courses and divide time among activities for 16 sessions. | 
+Start Simulator  
+What you can expect: Pick courses and divide time among activities for 16 sessions.  
 Output: Personal workload, attribute changes, milestones, and a graduation resume.
 
-Open Major Planner | 
-What you can expect: Select a major, enter remaining semesters, and mark course status. | 
+Open Major Planner  
+What you can expect: Select a major, enter remaining semesters, and mark course status.  
 Output: Remaining requirements, recommended schedules, and workload alerts.
 
-Classroom Demo | 
-What you can expect: Play Sessions 7–10, play an INFOSCI 102 interactive game and study at Duke. | 
+Classroom Demo  
+What you can expect: Play Sessions 7–10, play an INFOSCI 102 interactive game and study at Duke.  
 Output: A four-session walkthrough ending with **View My Resume**.
