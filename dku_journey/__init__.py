@@ -1,0 +1,2 @@
+"""DKU Undergraduate Journey simulation package."""
+# I didn't have this file initially, but after ChatGPT told me that even an empty __init__ file would be better to have a file like this to make the whole structure more comprehensive .

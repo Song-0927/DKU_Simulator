@@ -1,13 +1,21 @@
-Project name: DKU Simulator
+# DKU Simulator
 
-I propose to create DKU Undergraduate Journey, a Python simulation game belonging to the Design Stream. The player takes the role of a Duke Kunshan University undergraduate and makes decisions across four years of campus life. Through a dashboard with buttons and visible personal attributes, the game will let current and potential DKU students explore how different priorities shape their university experiences. My goal is to make the consequences of conflicting commitments easier to see and reflect on.
+**Ziqian Song · INFOSCI 102 Final Project · Design Stream**
 
-This idea comes from my experience of how difficult it can be to balance studying, exercise, socializing, work, research, and entertainment at DKU. Academic results and extracurricular achievements are visible, but stress, energy, and mood can be harder to recognize until they affect daily life. I want players to experiment with the undergraduate lives they imagine for themselves and discover the trade-offs involved. Different choices should support different satisfying outcomes, including academic achievements, meaningful experiences, and personal well-being.
+Can you fit a demanding course schedule, a research project, and time with friends into the same semester? DKU Simulator lets you explore that question over four years at Duke Kunshan University. In the **Simulator**, you choose courses each semester and divide a limited time budget among study, research, leadership, social life, and recovery every seven weeks. Your choices shape your knowledge, experience, fitness, and relationships. For example, if your fitness drops too low, you’ll have less time to spend next session. Along the way, you declare a major, spend a semester at Duke, and build a resume that reflects your decisions and achievements. You can open the **Major Planner** on its own or alongside the game to check remaining requirements and see which semesters might be overloaded. For a shorter introduction, the **Classroom Demo** takes you from sophomore spring through your Duke exchange in four sessions, and you can experience all the features in this demonstration if you want to have a quick taste about my project!
 
-The game will contain 16 sessions, each representing a seven-week period, with two sessions per semester. During each session, players will allocate a limited time budget among activities such as studying, research, exercise, socializing, extracurricular or work commitments, and rest. After confirming their choices, they will see changes in their attributes and progress before advancing. The dashboard will display the current session, available time, personal condition, and achievements. Attribute bars, color changes, and short feedback messages will make the consequences of choices visible.
+## Quick start
 
-The computational core will model interactions between time allocation, personal condition, and accumulated progress. For example, studying can improve academic performance, but high stress and low energy can reduce its effectiveness. Rest and exercise consume time while supporting recovery and later performance. Sustained research participation can build toward a research achievement, while extracurricular participation can lead to leadership opportunities. The program will track simulated GPA, research progress, and experiences such as club leadership or student work. I will refine the numerical rules during development so that choices have understandable consequences and no single activity is always the best option.
+With Python and Tkinter installed, open a terminal in the folder containing `Main.py` and run `python3 Main.py`. The home screen offers three ways to explore the project.
 
-Two features will give the journey longer-term decisions. At the beginning of sophomore year, players will choose Fall or Spring for a later Duke exchange semester. I will finalize the exchange year and timing rules during development. Completing exchange may increase experience capacity or unlock an opportunity. A small set of special events will also appear when specified conditions are met. Conversations with a professor, advisor, or senior could expand research potential, improve stress management, or increase leadership potential. Where an event raises a capacity, the player will still need to invest effort to develop that ability. I plan to begin with three events, each appearing at most once.
+Start Simulator 
+What you can expect: Pick courses and divide time among activities for 16 sessions. 
+Output: Personal workload, attribute changes, milestones, and a graduation resume.
 
-After the final session, the program will generate a resume summarizing the player's academic record, research achievements, and experiences. It will also provide fictional postgraduate or employment outcomes based on explicit game rules, alongside a reflection on well-being. These outcomes will be labeled as simulated rather than predictions of actual admissions or salaries. The ending will help players connect their final profile to the decisions they made throughout the journey.
+Open Major Planner
+What you can expect: Select a major, enter remaining semesters, and mark course status. 
+Output: Remaining requirements, recommended schedules, and workload alerts.
+
+Classroom Demo 
+What you can expect: Play Sessions 7–10, play an INFOSCI 102 interactive game and study at Duke.
+Output: A four-session walkthrough ending with **View My Resume**.
